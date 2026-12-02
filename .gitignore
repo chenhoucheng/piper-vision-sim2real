@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+models/
+verification_outputs/
+scene.xml
+sim2real/scan_debug_*.jpg
+*.npz
